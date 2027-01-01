@@ -59,7 +59,7 @@ jobs:
           VITE_PUBLIC_ANON_KEY: ${{ secrets.supabase_public_anon_key }}
           VITE_APPSIGNAL_API_KEY: ${{ secrets.appsignal_api_key }}
       - run: echo "Deploying to target ${{ inputs.firebase_target }}"
-      - uses: FirebaseExtended/action-hosting-deploy@500ac625ca2dd40cbd15f7659af953801858032a # v0.11.0
+      - uses: FirebaseExtended/action-hosting-deploy@29553fc0f0df023a63adbadd02d89f8e4011932a # v0.12.0
         with:
           repoToken: "${{ secrets.gh_token }}"
           firebaseServiceAccount: "${{ secrets.firebase_service_account_key }}"
